@@ -65,7 +65,7 @@ export default function Contact() {
                   <MapPin className="text-[#FF670B]" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-1">Our Office</h3>
+                  <h3 className="text-xl font-semibold mb-1">Our Location</h3>
                   <p className="text-gray-400">Karachi, Pakistan</p>
                 </div>
               </div>
