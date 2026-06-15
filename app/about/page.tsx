@@ -2,8 +2,6 @@
 
 import { motion } from "framer-motion";
 import { Target, Rocket, Quote, Star, StarHalf } from "lucide-react";
-import TextPressure from "@/components/TextPressure";
-import TiltedCard from "@/components/TiltedCard";
 import SpotlightCard from "@/components/SpotlightCard";
 
 export default function About() {
@@ -96,63 +94,6 @@ export default function About() {
         </div>
       </section>
 
-      {/* Meet the Team */}
-      <section className="py-32 px-6 bg-black">
-        <div className="max-w-7xl mx-auto text-center flex flex-col items-center">
-          <div className="mx-auto w-full max-w-[500px] md:max-w-[800px] h-[60px] md:h-[100px] mb-20">
-            <TextPressure 
-              text="MEET THE EXPERTS" 
-              flex={true} 
-              alpha={false} 
-              stroke={false} 
-              width={true} 
-              weight={true} 
-              italic={true} 
-              textColor="#ffffff" 
-              strokeColor="#FF670B" 
-              minFontSize={32} 
-            />
-          </div>
-          
-          <div className="flex flex-col md:flex-row justify-center gap-16 w-full max-w-5xl mx-auto">
-            {[
-              { name: "Sufiyan Maqsood", role: "CEO & DIGITAL STRATEGIST", desc: "Driving real growth for brands with data-driven marketing strategies.", img: "/WhatsApp Image 2026-04-19 at 5.14.54 PM.jpeg" },
-              { name: "Abdul Moiz", role: "CO-FOUNDER ", desc: "Delivering modern web solutions and AI enhanced visual content to elevate brands in the digital world", img: "/Gemini_Generated_Image_5mzufz5mzufz5mzu.png" }
-            ].map((member, i) => (
-              <motion.div 
-                key={i}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.2 }}
-                className="w-full md:w-[320px] rounded-[15px] shadow-[0_0_30px_rgba(255,103,11,0.15)]"
-              >
-                <TiltedCard
-                  imageSrc={member.img}
-                  altText={member.name}
-                  captionText={member.name}
-                  containerHeight="400px"
-                  containerWidth="100%"
-                  imageHeight="400px"
-                  imageWidth="100%"
-                  rotateAmplitude={12}
-                  scaleOnHover={1.05}
-                  showTooltip={true}
-                  displayOverlayContent={true}
-                  overlayContent={
-                    <div className="w-full h-[400px] p-6 flex flex-col justify-end bg-gradient-to-t from-black via-black/40 to-transparent rounded-[15px]">
-                      <h3 className="text-2xl font-bold mb-1 text-white">{member.name}</h3>
-                      <p className="text-[#FF670B] font-bold text-xs tracking-[0.2em] uppercase mb-3">{member.role}</p>
-                      <p className="text-sm text-gray-200">{member.desc}</p>
-                    </div>
-                  }
-                />
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Testimonials */}
       <section className="py-24 px-6 bg-[#050505]">
         <div className="max-w-7xl mx-auto text-center flex flex-col items-center">
@@ -177,7 +118,25 @@ export default function About() {
                 name: "Hammad Ali", 
                 project: "IT Services Provider", 
                 rating: 4,
-                feedback: "InnoDigitix helped us improve our online presence and generate better leads. The quality of inquiries increased, and we started closing more deals. Their approach is practical and result-oriented" 
+                feedback: "InnoDigitix helped us improve our online presence and generate better leads. The quality of inquiries increased, and we started closing more deals. Their approach is practical and result-oriented." 
+              },
+              {
+                name: "Ayesha Malik",
+                project: "SaaS Startup Founder",
+                rating: 5,
+                feedback: "The web application developed by InnoDigitix exceeded our expectations. The UI/UX is outstanding, and the performance is incredibly fast. Their engineering and design teams are truly top-notch."
+              },
+              {
+                name: "Farhan Ahmed",
+                project: "Real Estate Broker",
+                rating: 5,
+                feedback: "Our search rankings and organic traffic skyrocketed after implementing their SEO roadmap. We are now ranking on the first page for highly competitive local keywords, bringing in daily high-ticket leads."
+              },
+              {
+                name: "Sara Yusuf",
+                project: "Fashion Brand Director",
+                rating: 4.8,
+                feedback: "InnoDigitix rebranded our entire digital identity. From a custom modern Shopify store to stunning visual assets, they elevated our brand to feel extremely premium and cohesive."
               }
             ].map((testimonial, i) => (
               <motion.div 
