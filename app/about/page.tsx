@@ -94,11 +94,11 @@ export default function About() {
         </div>
       </section>
 
-      {/* Testimonials */}
+      {/* Client Reviews */}
       <section className="py-24 px-6 bg-[#050505]">
         <div className="max-w-7xl mx-auto text-center flex flex-col items-center">
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-            <h2 className="text-4xl md:text-5xl font-bold mb-16">Client <span className="text-[#FF670B]">Testimonials</span></h2>
+            <h2 className="text-4xl md:text-5xl font-bold mb-16">Clients <span className="text-[#FF670B]">Reviews</span></h2>
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full">
             {[
